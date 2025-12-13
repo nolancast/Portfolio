@@ -21,7 +21,7 @@ export const Home = () => {
                 
                     <p className="text-gray-400 text-base sm:text-lg mb-6 md:mb-8 max-w-lg text-center md:text-left">
                         I am a passionate and hard working student at Indiana University Bloomington. 
-                        Currently striving to further build my base in data analytics and software development as a whole. 
+                        Currently striving to further build my base in software development and data analytics as a whole. 
                         Additionally, seeking opportunities where I can grow as a professional through guidance and hands-on experience, while being challenged to develop my skills in a dynamic environment.
                     </p>
                 </div>
