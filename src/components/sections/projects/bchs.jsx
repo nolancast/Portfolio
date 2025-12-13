@@ -61,7 +61,7 @@ const BrownCountyHumaneSociety = () => {
                             <strong>Client Engagement:</strong> Conducting an initial meeting to learn about the agency’s goals and a final meeting to present our findings.
                         </p>
                         <p className="text-gray-300 mt-2 ml-8">
-                            <strong>Assessments:</strong> Performing heuristic evaluations, user journey mapping, accessibility audits, and website performance testing.
+                            <strong>Assessments:</strong> Performing heuristic evaluations, user journey mapping, accessibility audits, and website performance testing. The specific areas of the website that I focused on were the Headers & Content Structure as well as the hyperlinks. Where I looked over their source code to ensure that the headers were properly structured and that the hyperlinks were descriptive and accessible.
                         </p>
                         <p className="text-gray-300 mt-2 ml-8">
                             <strong>Collaboration:</strong> Coordinating with my team to ensure timely delivery of assessments and recommendations.
