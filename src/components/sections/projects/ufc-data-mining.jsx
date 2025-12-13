@@ -46,7 +46,7 @@ export const UFCDataMining = () => {
                 {/* Right Side: Description */}
                 <div style={{ flex: "1 1 700px" }}>
                     <div style={{ marginBottom: "2rem" }}>
-                        <h2 className="font-bold text-gray-300">Problem Statement</h2>
+                        <h2 className="font-bold text-gray-300">Mission Statement</h2>
                         <p className="text-gray-300 mt-2">
                             The Ultimate Fighting Championship (UFC) is a fast-growing sport with a complex and dynamic competitive landscape. Fans, analysts, and bettors are often interested in predicting fight outcomes based on various statistics and odds. This project aims to develop a classification model that predicts UFC fight winners using historical data, including fighter odds and expected values, while exploring the relationship between betting metrics and fight outcomes. By building predictive models, we hope to provide a data-driven approach that offers insights into fighter performance trends and informs future match predictions.
                         </p>

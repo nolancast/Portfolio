@@ -1,6 +1,6 @@
 export const About = () => {
     const frontendSkills = ["React", "TailwindCSS", "HTML", "CSS", "JavaScript"]
-    const backendSkills = ["Python", "C", "Java"] 
+    const backendSkills = ["Python", "C", "Java", "SQL"] 
     return (
         <section id="about" className="flex items-center justify-center min-h-screen py-20">
                 <div className="max-w-3xl mx-auto px-4">
