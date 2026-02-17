@@ -71,15 +71,15 @@ export const About = () => {
                                 </h3>
                                 <div className="space-y-4 text-gray-300">
                                     <div>
-                                        <h4 className="font-semibold"> Access User Testing Intern with Serve IT (Aug. 2025 - Present) </h4>
-                                    </div>
-                                    <div>
                                         <h4 className="font-semibold"> Project Lead Developer & Event Coordinator for Indiana University's Society of Hispanic Professional Engineers (Aug. 2024 - Present)</h4>
                                         
                                     </div>
                                     <div>
                                         <h4 className="font-semibold"> General Merchandise Expert at Target (Oct. 2023 - Present)</h4>
                                         
+                                    </div>
+                                    <div>
+                                        <h4 className="font-semibold"> Access User Testing Intern with Serve IT (Aug. 2025 - Dec. 2025) </h4>
                                     </div>
                                     <div>
                                         <h4 className="font-semibold"> Mover at Two Men and a Truck (May 2025 - Aug. 2025)</h4>

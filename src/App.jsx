@@ -13,6 +13,7 @@ import CrestmontBGC from './components/sections/projects/crestmont-bgc';
 import SHPEWebsite from './components/sections/projects/shpe-website';
 import { UFCDataMining } from './components/sections/projects/ufc-data-mining';
 import BrownCountyHumaneSociety from './components/sections/projects/bchs';
+import InstagramUnfollowerChecker from './components/sections/projects/unfollowers';
 
 
 
@@ -37,7 +38,7 @@ function App() {
             <Route path="/projects/shpe" element={<SHPEWebsite />} />
             <Route path="/projects/ufc-data-mining" element={<UFCDataMining />} />
             <Route path="/projects/bchs" element={<BrownCountyHumaneSociety />} />
-
+            <Route path="/projects/unfollowers" element={<InstagramUnfollowerChecker />} />
           </Routes>
         </Router>
       </div>

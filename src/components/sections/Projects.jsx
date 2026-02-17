@@ -2,6 +2,12 @@ import { Link } from "react-router-dom";
 export const Projects = () => {
     const projects = [
         {
+            title: "Instagram Unfollower Checker",
+            image: "/Portfolio/Instagram.webp",
+            link: "/projects/unfollowers",
+            description: "Developed a Python application that parses Instagram followers and following lists to identify unfollowers, in order to provide users with insights into their social media connections."
+        },
+        {
             title: "Brown County Humane Society",
             image: "/Portfolio/bchs.png",
             link: "/projects/bchs",
