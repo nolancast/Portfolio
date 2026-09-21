@@ -2,6 +2,12 @@ import { Link } from "react-router-dom";
 export const Projects = () => {
     const projects = [
         {
+            title: "Indiana Department of Health",
+            image: "/Portfolio/idoh.webp",
+            link: "/projects/idoh",
+            description: ""
+        },
+        {
             title: "Instagram Unfollower Checker",
             image: "/Portfolio/Instagram.webp",
             link: "/projects/unfollowers",
