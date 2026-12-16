@@ -5,7 +5,7 @@ export const Projects = () => {
             title: "Indiana Department of Health",
             image: "/Portfolio/idoh.webp",
             link: "/projects/idoh",
-            description: "As a Data Viz / BI Intern with the Indiana Department of Health, I reviewed dashboards for accessibility and clarity and designed a Medicaid dental provider finder, learning to build around users' needs while adapting to the slower pace of agency work."
+            description: "Reviewed dashboards for accessibility and clarity and designed a Medicaid dental provider finder, learning to build around users' needs while adapting to the slower pace of agency work."
         },
         {
             title: "Instagram Unfollower Checker",
