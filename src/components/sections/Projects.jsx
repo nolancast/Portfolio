@@ -5,7 +5,7 @@ export const Projects = () => {
             title: "Indiana Department of Health",
             image: "/Portfolio/idoh.webp",
             link: "/projects/idoh",
-            description: "Reviewed dashboards for accessibility and clarity and designed a Medicaid dental provider finder, learning to build around users' needs while adapting to the slower pace of agency work."
+            description: "Delivered dashboard review recommendations, supporting accessibility and clarity goals. Additionally, designed a Medicaid dental provider finder, learning to build around users' needs to help patients find dental care."
         },
         {
             title: "Instagram Unfollower Checker",
